@@ -1,0 +1,32 @@
+# Dependencies & build artifacts
+node_modules/
+dist/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Compiled native binaries (rebuilt locally by klod/blackwell/cuda/build_cuda.py)
+*.dll
+*.dll.old
+*.old
+*.so
+*.dylib
+*.lib
+*.exp
+*.obj
+*.pdb
+*.exe
+klod/blackwell/cuda/build/
+
+# Models, runtime data & logs
+models/
+*.gguf
+*.safetensors
+*.bin
+.klod/
+*.log
+.DS_Store
+Thumbs.db
